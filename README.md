@@ -160,7 +160,7 @@ The goal is simple:
 - **Trip Planning:** Record destinations, expected return times and grace periods.
 - **Return Reminders:** Stay aware of upcoming return deadlines.
 - **Trip Extensions:** Update your expected return time when plans change.
-- **Daily Check-ins:** Add check-ins for longer adventures.
+- **Daily Check-ins:** For the ill or elderly.
 - **SOS Alerts:** Notify your chosen contacts when you need help.
 - **Missed Check-in Alerts:** Trigger notifications when an expected check-in is missed.
 - **Return-time Alerts:** Notify your Safety Circle when you don't confirm your safe return.
