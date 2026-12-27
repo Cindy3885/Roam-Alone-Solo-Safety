@@ -253,6 +253,7 @@ The main application components are:
 
 Roam Alone is designed to provide an additional communication and safety arrangement. It cannot guarantee that a person will be located, contacted, assisted or reached in an emergency.
 
+
 ### Notification and Message Delivery
 
 The application relies on third-party services and infrastructure, including Cloudflare, Brevo, internet connectivity, mobile networks, email services, browsers and individual device settings.
@@ -269,6 +270,7 @@ Messages and notifications may be delayed, blocked, rejected, filtered, lost or 
 
 **Users acknowledge that a notification being sent does not guarantee that it will be received, seen or acted upon.**
 
+
 ### User Responsibility
 
 Users are responsible for:
@@ -283,6 +285,7 @@ Users are responsible for:
 
 Roam Alone must not replace direct contact with emergency services, medical professionals or other appropriate assistance providers. It is a secondary backup system. 
 
+
 **Your Safety Comes First**
 
 Roam Alone does not encourage, recommend or endorse undertaking potentially dangerous activities alone, including solo hiking, remote outdoor adventures, extreme sports or other activities where assistance may not be readily available.
@@ -295,6 +298,7 @@ Roam Alone is designed to provide connection and reassurance, not to replace com
 
 Your safety should always come first.
 
+
 **Responsible Pet Ownership**
 
 Roam Alone does not endorse leaving pets unattended at home for extended periods, particularly overnight or for multiple days, without appropriate care and supervision.
@@ -304,6 +308,7 @@ Pets depend on people for food, fresh water, companionship, exercise, hygiene an
 If you need to travel or spend time away from home, please arrange for a trusted person or qualified pet sitter to care for your animals.
 
 Our pets rely on us. Their safety and wellbeing should never be left to chance.
+
 
 ### Limitation of Liability
 
@@ -323,6 +328,7 @@ Nothing in this disclaimer is intended to exclude or limit any liability that ca
 
 ---
 
+
 ## COPYRIGHT AND INTELLECTUAL PROPERTY
 
 **© 2026 Cindy Swigelaar. All Rights Reserved.**
@@ -330,6 +336,7 @@ Nothing in this disclaimer is intended to exclude or limit any liability that ca
 Roam Alone is an independently created project owned and maintained by Cindy Swigelaar.
 
 The original concept, project name, branding, visual identity, application design, original documentation, original written content and original source code are protected by applicable copyright and intellectual property laws.
+
 
 ### Ownership and Permission
 
@@ -339,6 +346,7 @@ Unless expressly stated otherwise:
 - Original application source code and original project materials are owned by Cindy Swigelaar.
 - Project documentation, original designs, graphics and written content may not be reproduced or redistributed without permission.
 - The project may not be copied, republished, modified for redistribution or commercially exploited without prior written permission from the copyright owner, except where permitted by applicable law.
+- 
 
 ### Third-Party Technologies
 
@@ -347,6 +355,7 @@ Roam Alone uses third-party technologies, services and tools, including Cloudfla
 These products, services, libraries and their respective trademarks remain the property of their respective owners and are governed by their own licences, terms and conditions.
 
 Nothing in this notice claims ownership of third-party software, services or trademarks.
+
 
 ### Permission and Enquiries
 
