@@ -77,15 +77,25 @@ No live tracking. No continuous location sharing. No requirement to report every
 
 Sam knows the plan. Nobody is watching your journey.
 
-### 3. Check In When Needed
+### 3. Personal Welfare Check-Ins
 
-For longer trips or periods away, schedule daily check-ins.
+A little reassurance goes a long way.
+
+Living alone, recovering from illness, or simply wanting an extra layer of reassurance? Set up scheduled daily check-ins to let someone know you're safe and doing okay.
+
+If you miss a scheduled check-in, your nominated emergency contact can be notified so they can follow up.
+
+Designed for:
+
+- Elderly people living independently.
+- People recovering from illness or surgery.
+- Individuals managing ongoing health challenges.
+- People living alone who want an additional safety net.
+- Anyone who would appreciate regular welfare check-ins.
 
 You can:
 
-- Confirm that you're safe.
-- Extend your expected return time.
-- Cancel a trip when plans change.
+- Confirm that you're safe. 
 - Use SOS if something goes wrong.
 
 ### 4. When Something Doesn't Go to Plan
@@ -102,43 +112,6 @@ When you're safe, an all-clear notification lets everyone know.
 
 ---
 
-## WHO IS ROAM ALONE FOR?
-
-### The Independent Explorer
-
-For people who love their freedom, enjoy travelling independently, explore new places or simply prefer doing things at their own pace.
-
-Roam Alone adds a safety net without taking away the independence that makes these experiences special.
-
-### The Pet Parent
-
-For people with dogs, cats or other animals waiting at home.
-
-If something unexpected happens and you don't return, your chosen contacts can be alerted so they can check on you and, where needed, arrange care for your pets.
-
-Because your pets depend on you, and their wellbeing matters too.
-
-### The Independent Homeowner or Tenant
-
-For anyone living independently who would appreciate a welfare check if they became ill, were unable to get home or missed an expected check-in.
-
-### The Newcomer
-
-For people who have recently moved to a new town or city and are still getting familiar with their surroundings and building their local connections.
-
-### The Holidaymaker
-
-For people travelling, taking solo holidays or visiting unfamiliar destinations.
-
-Enjoy your trip while knowing that someone you trust can be alerted if you don't return as expected.
-
-### The Hiker and Camper
-
-For people who enjoy the outdoors, hiking trails, camping, road trips and exploring beyond familiar surroundings.
-
-A little preparation can make a big difference when plans don't go as expected.
-
----
 
 ## PRIVACY COMES FIRST
 
@@ -269,16 +242,6 @@ The main application components are:
 - Database binding: `DB`
 - Assets binding: `ASSETS`
 
----
-
-## DEPLOYMENT
-
-### Requirements
-
-- Node.js and npm.
-- A Cloudflare account.
-- A Cloudflare D1 database.
-- Cloudflare Worker configuration and required secrets.
 
 ---
 
@@ -292,7 +255,7 @@ Roam Alone is designed to provide an additional communication and safety arrange
 
 The application relies on third-party services and infrastructure, including Cloudflare, Brevo, internet connectivity, mobile networks, email services, browsers and individual device settings.
 
-The creator and maintainer, Cindy Swigelaar, cannot guarantee that any email, alert, invitation, reminder, push notification or other communication sent through Roam Alone will be:
+The creator and maintainer, Cindy Swigelaar, cannot guarantee that any email, automatic alert, invitation, reminder, push notification or other communication sent through Roam Alone will be:
 
 - Successfully delivered.
 - Received by the intended recipient.
@@ -316,7 +279,29 @@ Users are responsible for:
 - Ensuring that pets and other dependants have appropriate alternative care arrangements.
 - Not relying exclusively on Roam Alone for personal safety or emergency assistance.
 
-Roam Alone must not replace direct contact with emergency services, medical professionals or other appropriate assistance providers.
+Roam Alone must not replace direct contact with emergency services, medical professionals or other appropriate assistance providers. It is a secondary backup system. 
+
+Your Safety Comes First
+
+Roam Alone does not encourage, recommend or endorse undertaking potentially dangerous activities alone, including solo hiking, remote outdoor adventures, extreme sports or other activities where assistance may not be readily available.
+
+We strongly encourage users to prioritise their personal safety, assess risks responsibly and have a trusted person accompany them whenever an activity presents a potential safety risk.
+
+Check-ins, location sharing and emergency contacts are additional safety measures, not substitutes for having someone physically present when needed.
+
+Roam Alone is designed to provide connection and reassurance, not to replace common-sense safety precautions, responsible planning or emergency assistance.
+
+Your safety should always come first.
+
+Responsible Pet Ownership
+
+Roam Alone does not endorse leaving pets unattended at home for extended periods, particularly overnight or for multiple days, without appropriate care and supervision.
+
+Pets depend on people for food, fresh water, companionship, exercise, hygiene and attention. Automated check-ins, cameras or remote monitoring are not substitutes for responsible pet care.
+
+If you need to travel or spend time away from home, please arrange for a trusted person or qualified pet sitter to care for your animals.
+
+Our pets rely on us. Their safety and wellbeing should never be left to chance.
 
 ### Limitation of Liability
 
