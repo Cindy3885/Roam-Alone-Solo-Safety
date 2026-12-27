@@ -7,7 +7,9 @@
 
 Roam Alone is a free independent South African safety and welfare-check application designed for people who enjoy travelling, exploring and living independently.
 
-Whether you're heading out on a solo adventure, taking a holiday, hiking a trail, camping, visiting somewhere new or simply going about your everyday life, Roam Alone provides an additional layer of reassurance without compromising your independence.
+Whether you're heading out for a night on your own, visiting somewhere new, travelling solo or simply going about your everyday life, Roam Alone offers an additional layer of reassurance while allowing you to maintain your independence.
+
+(Always remember that some activities, such as hiking or remote adventures, are safer with someone by your side).
 
 There is **NO live location tracking, NO continuous GPS monitoring and NO routine reporting of your movements**.
 
