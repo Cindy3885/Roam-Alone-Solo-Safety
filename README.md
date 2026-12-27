@@ -1,47 +1,64 @@
-
 # Roam Alone 🐾
 
-### Travel informed. Explore confidently. Stay aware.
+## Travel informed. Explore confidently. Stay aware.
 
 **Your freedom. Your privacy. Your peace of mind.**
 
-Roam Alone was created especially for independent solo travellers, hikers, campers and people living alone who want to enjoy their freedom without being continuously monitored or having to report their movements to someone. There is no live location tracking, no watching over your shoulder and no routine reporting. You simply tell Sam, our lovely four-legged mascot (who happens to be one of the creator's own dogs), where you're going and when you expect to be back. If you don't return as planned or miss a scheduled check-in, an alert is triggered to someone in your chosen Safety Circle.
+Roam Alone is an independent South African safety and welfare-check application designed for people who enjoy travelling, exploring and living independently.
 
-The original inspiration came from a very real concern: **what happens to the pets waiting at home if something unexpected happens to the person caring for them, and nobody knows?** Roam Alone was designed with independent people in mind who may not have friends or family living nearby, but who still have pets depending on them. It is also useful for people living alone who may need a welfare check if they become unwell, as well as people who are new to a town, travelling on holiday or simply exploring somewhere unfamiliar. You don't need to own pets to use Roam Alone. You just need to value your independence and want someone to know if something might be wrong.
+Whether you're heading out on a solo adventure, taking a holiday, hiking a trail, camping, visiting somewhere new or simply going about your everyday life, Roam Alone provides an additional layer of reassurance without compromising your independence.
 
-**Live application:** https://roam-alone.cindy-swig26.workers.dev
+There is **NO live location tracking, NO continuous GPS monitoring and NO routine reporting of your movements**.
+
+You simply tell Sam, our four-legged mascot (one of the creator's own dogs), where you're going and when you expect to be back. If you don't confirm your safe return or miss a scheduled check-in, an alert is triggered to someone in your chosen Safety Circle.
+
+The original inspiration behind Roam Alone came from a very important question:
+
+**What happens to the pets waiting at home if something unforeseen happens to the person caring for them?**
+
+For people who live independently and have animals depending on them, this is an important consideration. If their return is unexpectedly delayed or they are unable to get home, someone should have a way of knowing that a welfare check or pet-care arrangement may be needed.
+
+Roam Alone was created with that thought in mind, but its purpose extends well beyond pet ownership.
+
+It is for independent travellers, solo adventurers, people living alone, holidaymakers, hikers, campers and anyone who values personal freedom while appreciating a sensible safety arrangement.
+
+**You remain independent. You remain private. Your chosen contacts are alerted when a safety event requires their attention.**
+
+**Live Application:** https://roam-alone.cindy-swig26.workers.dev
+
 
 ---
 
-## The Idea Behind Roam Alone
+## THE IDEA BEHIND ROAM ALONE
 
-Being independent should never mean being invisible.
+Independence is something worth protecting.
 
-Some people travel alone. Some live far away from family. Some have recently moved to a new town. Others enjoy hiking, camping and exploring on their own.
+Some people love travelling alone. Others enjoy exploring nature, camping, hiking or discovering unfamiliar places. Many people live independently and appreciate having the freedom to make their own plans.
 
-And some have nobody nearby who would immediately notice if they didn't come home.
+But independence also comes with practical considerations.
 
-For pet owners, there is another worry: the animals waiting at home, completely dependent on someone who may unexpectedly be unable to return.
+If something unexpected happens, would someone know if you hadn't returned? Could someone check on your wellbeing? Would they know that your pets might be waiting at home?
 
-Roam Alone offers a simple way to address that concern.
+Roam Alone offers a simple way to establish that safety net.
 
-It does not follow you, track your movements or demand regular reports. It simply provides a safety net if you don't arrive back when expected or miss a check-in.
+It doesn't follow you, track your movements or require you to report your activities. It works around the plans and check-ins you choose to create.
 
-**You remain free to live your life. Your chosen people are only contacted when an alert is triggered.**
+**No tracking. No unnecessary reporting. No loss of independence. Just a safety net when it matters.**
 
 ---
 
-## How It Works
+## HOW IT WORKS
 
 ### 1. Build Your Safety Circle
 
-Choose the people who should be contacted if something goes wrong.
+Choose the people you trust to receive notifications if something goes wrong.
 
 These could be:
+
 - Friends or family.
 - A trusted neighbour.
-- A nearby contact who could check on your home or pets.
-- Someone who could arrange help if you're away or unwell.
+- Someone who could check on your home or pets.
+- A person who could arrange assistance if you're away or unwell.
 
 Your contacts receive an invitation and can accept their role without needing to create a Roam Alone account.
 
@@ -50,11 +67,14 @@ You can also arrange backup contacts for escalation.
 ### 2. Tell Sam Where You're Going
 
 Create a trip with:
+
 - Your destination.
 - Your expected return time.
 - A grace period before an alert is triggered.
 
-That's it. No live tracking. No continuous location sharing. No need to report every move.
+That's it.
+
+No live tracking. No continuous location sharing. No requirement to report every move.
 
 Sam knows the plan. Nobody is watching your journey.
 
@@ -63,6 +83,7 @@ Sam knows the plan. Nobody is watching your journey.
 For longer trips or periods away, schedule daily check-ins.
 
 You can:
+
 - Confirm that you're safe.
 - Extend your expected return time.
 - Cancel a trip when plans change.
@@ -70,7 +91,7 @@ You can:
 
 ### 4. When Something Doesn't Go to Plan
 
-If you don't confirm you're safe after your expected return time and grace period, or you miss a scheduled check-in, an alert is triggered to your chosen Safety Circle.
+If you don't confirm your safe return after your expected return time and grace period, or miss a scheduled check-in, an alert is triggered to your chosen Safety Circle.
 
 If nobody responds, the escalation process can notify backup contacts.
 
@@ -78,17 +99,17 @@ Your contacts can then follow up, check on your wellbeing or arrange appropriate
 
 When you're safe, an all-clear notification lets everyone know.
 
-**No unnecessary updates. No constant monitoring. Just a safety net when it matters.**
+**You go about your life. Your chosen people are contacted when an alert is triggered, not while you're simply living it.**
 
 ---
 
-## Who Is Roam Alone For?
+## WHO IS ROAM ALONE FOR?
 
-### The Solo Lone Ranger
+### The Independent Explorer
 
-For people who enjoy their independence, travel alone, explore remote places or simply prefer doing things on their own.
+For people who love their freedom, enjoy travelling independently, explore new places or simply prefer doing things at their own pace.
 
-You don't need a partner, nearby family or a group of friends to have a safety plan.
+Roam Alone adds a safety net without taking away the independence that makes these experiences special.
 
 ### The Pet Parent
 
@@ -96,31 +117,33 @@ For people with dogs, cats or other animals waiting at home.
 
 If something unexpected happens and you don't return, your chosen contacts can be alerted so they can check on you and, where needed, arrange care for your pets.
 
-Because your pets shouldn't be left without help simply because nobody knew something had happened.
+Because your pets depend on you, and their wellbeing matters too.
 
-### The Person Living Alone
+### The Independent Homeowner or Tenant
 
 For anyone living independently who would appreciate a welfare check if they became ill, were unable to get home or missed an expected check-in.
 
-A little reassurance can make a meaningful difference.
-
 ### The Newcomer
 
-For people who have recently moved to a new town or city and haven't yet built a nearby support network.
+For people who have recently moved to a new town or city and are still getting familiar with their surroundings and building their local connections.
 
-Your Safety Circle can include trusted people who live elsewhere, with local backup contacts where available.
+### The Holidaymaker
 
-### The Holidaymaker and Explorer
+For people travelling, taking solo holidays or visiting unfamiliar destinations.
 
-For people travelling, hiking, camping or visiting unfamiliar places.
+Enjoy your trip while knowing that someone you trust can be alerted if you don't return as expected.
 
-Enjoy your adventure without having to share your live movements or constantly update someone.
+### The Hiker and Camper
+
+For people who enjoy the outdoors, hiking trails, camping, road trips and exploring beyond familiar surroundings.
+
+A little preparation can make a big difference when plans don't go as expected.
 
 ---
 
-## Privacy Comes First
+## PRIVACY COMES FIRST
 
-**Roam Alone is not a tracking app.**
+**Roam Alone is NOT a tracking app.**
 
 Your independence and privacy are fundamental to the way it was designed.
 
@@ -134,27 +157,32 @@ Your independence and privacy are fundamental to the way it was designed.
 
 You decide where you're going, who belongs in your Safety Circle and what information you choose to share.
 
-The system only triggers notifications when a planned return time or scheduled check-in is missed, or when you deliberately use SOS.
+The application uses the trip and check-in information you provide to determine when an alert should be triggered. It does not need to follow your physical movements to do this.
 
-Your privacy is respected. Your freedom stays yours.
+**Your privacy is respected. Your freedom stays yours.**
 
 ---
 
-## Pet Care Information
+## PET CARE INFORMATION
 
 Pets are not an afterthought in Roam Alone.
 
-The original idea was built around the people who have animals depending on them, particularly those who live independently or don't have family nearby.
+The original idea was inspired by people who have animals depending on them, particularly those who live independently.
 
-Pet-care information can be shared with caregivers you choose, helping them understand what your animals may need if you cannot return home.
+If something unexpected happens and you cannot return home, your chosen contacts can be alerted. They may then be able to check on your wellbeing and, where necessary, arrange care for your pets.
 
-The goal is simple: if something unexpected happens to you, there is a better chance that someone will know your pets may need attention.
+Pet-care information can be shared with caregivers you choose, helping them understand what your animals may need.
+
+The goal is simple:
+
+**If something happens to you, there should be a way for someone to know that your pets may need attention too.**
 
 ---
 
-## Key Features
+## KEY FEATURES
 
 - **Safety Circle:** Choose trusted people to receive safety notifications.
+- **Contact Invitations:** Invite Safety Circle contacts without requiring them to create an account.
 - **Trip Planning:** Record destinations, expected return times and grace periods.
 - **Return Reminders:** Stay aware of upcoming return deadlines.
 - **Trip Extensions:** Update your expected return time when plans change.
@@ -168,30 +196,70 @@ The goal is simple: if something unexpected happens to you, there is a better ch
 
 ---
 
-## Technology Stack
+## APPLICATION SCREENSHOTS
 
-Roam Alone uses a lightweight serverless architecture.
+The following screenshots illustrate the Roam Alone application.
 
-| Technology | Purpose |
-|---|---|
-| Cloudflare Workers | Application hosting and backend execution |
-| Cloudflare D1 | Database |
-| Cloudflare Workers Assets | Static application files |
-| JavaScript | Application logic and interface |
-| Brevo | Transactional email delivery |
-| Web Push / VAPID | Browser push notification infrastructure |
-| Wrangler | Cloudflare deployment and development tooling |
-| GitHub | Source code and project version control |
+![Roam Alone Screenshot](./RA.png)
 
-The architecture is designed to keep infrastructure lightweight and avoid the need for a traditional always-on server.
+![Roam Alone Screenshot](./RA1.png)
+
+![Roam Alone Screenshot](./RA2.png)
+
+![Roam Alone Screenshot](./RA3.png)
+
+![Roam Alone Screenshot](./RA4.png)
+
+![Roam Alone Screenshot](./RA5.png)
+
+![Roam Alone Screenshot](./RA6.png)
+
+![Roam Alone Screenshot](./RA7.png)
+
+![Roam Alone Screenshot](./RA_2.png)
 
 ---
 
-## Deployment
+## TECHNOLOGY STACK
+
+Roam Alone is built using a lightweight JavaScript-based application architecture and serverless Cloudflare infrastructure.
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure and page content |
+| CSS3 | Responsive styling and user interface design |
+| Vanilla JavaScript (ES Modules) | Frontend functionality, application logic and interactions |
+| JavaScript | Backend Worker logic and API processing |
+| Cloudflare Workers | Serverless application hosting and backend execution |
+| Cloudflare D1 | Persistent relational database using SQLite |
+| Cloudflare Workers Assets | Hosting and delivery of static application files |
+| Brevo API | Transactional email delivery |
+| Web Push API | Browser push notification functionality |
+| VAPID | Authentication for web push notifications |
+| Wrangler CLI | Cloudflare configuration, development and deployment |
+| Node.js / npm | Development tooling and dependency management |
+| Git | Source code version control |
+| GitHub | Repository hosting and project documentation |
+
+The application uses native JavaScript modules rather than relying on a heavyweight frontend framework.
+
+Its serverless architecture avoids the need to maintain a traditional always-on application server.
+
+---
+
+## APPLICATION ARCHITECTURE
 
 Roam Alone is deployed as a **Cloudflare Worker with static assets**, rather than a standalone Cloudflare Pages project.
 
-The application uses Cloudflare D1 for persistent data storage and Worker environment bindings for configuration.
+The main application components are:
+
+- **Frontend:** HTML5, CSS3 and JavaScript modules.
+- **Backend:** JavaScript executed by Cloudflare Workers.
+- **Database:** Cloudflare D1, using SQLite.
+- **Email notifications:** Brevo transactional email integration.
+- **Browser notifications:** Web Push infrastructure using VAPID.
+- **Deployment:** Wrangler CLI.
+- **Source control:** Git and GitHub.
 
 ### Main Configuration
 
@@ -201,119 +269,112 @@ The application uses Cloudflare D1 for persistent data storage and Worker enviro
 - Database binding: `DB`
 - Assets binding: `ASSETS`
 
-### Deploying
+---
 
-Install dependencies:
+## DEPLOYMENT
 
-```bash
-npm install
-```
+### Requirements
 
-Deploy using Wrangler:
-
-```bash
-npm run deploy
-```
-
-Database migrations and schema updates should follow the project's existing migration scripts.
-
-### Environment Variables and Secrets
-
-The application uses configuration values and protected secrets.
-
-Examples include:
-
-- `APP_URL`
-- `MAIL_FROM`
-- `MAIL_FROM_NAME`
-- `EMAIL_PROVIDER`
-- `DEV_MODE`
-- `VAPID_SUBJECT`
-- `BREVO_API_KEY`
-- `SECRET`
-- `VAPID_PUBLIC`
-- `VAPID_PRIVATE_JWK`
-
-**Security:** Never commit API keys, private VAPID keys, authentication secrets or other credentials to GitHub. Configure secrets through Cloudflare Worker secrets.
+- Node.js and npm.
+- A Cloudflare account.
+- A Cloudflare D1 database.
+- Cloudflare Worker configuration and required secrets.
 
 ---
 
-## Project Structure
+## IMPORTANT SAFETY AND LIABILITY DISCLAIMER
 
-```text
-roam-alone/
-│
-├── public/
-│   ├── index.html
-│   ├── css/
-│   ├── js/
-│   ├── img/
-│   └── ...
-│
-├── src/
-│   └── worker.js
-│
-├── migrations/
-│
-├── package.json
-├── wrangler.toml
-└── README.md
-```
+**Roam Alone is an additional safety and welfare-check tool. It is NOT an emergency response service and must never be treated as a guaranteed means of obtaining assistance.**
 
-The structure above represents the main application areas. Additional files and folders support the application's functionality.
+Roam Alone is designed to provide an additional communication and safety arrangement. It cannot guarantee that a person will be located, contacted, assisted or reached in an emergency.
 
----
+### Notification and Message Delivery
 
-## Project Status
+The application relies on third-party services and infrastructure, including Cloudflare, Brevo, internet connectivity, mobile networks, email services, browsers and individual device settings.
 
-Roam Alone has been deployed to Cloudflare Workers and is accessible through its live application URL.
+The creator and maintainer, Cindy Swigelaar, cannot guarantee that any email, alert, invitation, reminder, push notification or other communication sent through Roam Alone will be:
 
-Development and validation focus on:
+- Successfully delivered.
+- Received by the intended recipient.
+- Delivered within a particular timeframe.
+- Displayed or noticed by the recipient.
+- Acknowledged or acted upon.
 
-- Account registration and authentication.
-- Safety Circle invitations and contact management.
-- Trip planning and return-time monitoring.
-- Daily check-ins and missed check-in alerts.
-- SOS and escalation behaviour.
-- Email and browser push notification delivery.
-- Pet-care information.
-- Privacy and account security.
-- Cross-device usability.
+Messages and notifications may be delayed, blocked, rejected, filtered, lost or undelivered because of technical failures, service interruptions, network problems, incorrect contact details, device settings or circumstances outside the creator's control.
 
-Individual features should be considered subject to testing and validation. Deployment alone does not establish that every notification or safety workflow has been fully verified.
+**Users acknowledge that a notification being sent does not guarantee that it will be received, seen or acted upon.**
 
----
+### User Responsibility
 
-## An Independent South African Project
+Users are responsible for:
 
-Roam Alone is created and maintained by **Cindy Swigelaar** as an independent South African project.
+- Providing accurate information and contact details.
+- Selecting appropriate and reliable Safety Circle contacts.
+- Ensuring that their contacts understand their role.
+- Keeping trip and check-in information up to date.
+- Making independent arrangements for emergency assistance.
+- Ensuring that pets and other dependants have appropriate alternative care arrangements.
+- Not relying exclusively on Roam Alone for personal safety or emergency assistance.
 
-And then there's Sam.
+Roam Alone must not replace direct contact with emergency services, medical professionals or other appropriate assistance providers.
 
-Sam is not just a random mascot. She's one of Cindy's own dogs, and the inspiration behind the friendly face of Roam Alone.
+### Limitation of Liability
 
-A little tough-looking, very loyal, and perfectly suited to keeping an eye on things without actually keeping an eye on you.
+To the fullest extent permitted by applicable law, Cindy Swigelaar accepts no liability for any loss, damage, injury, expense or other consequences arising directly or indirectly from:
 
-Because that's the whole point.
+- Notifications or messages that fail to deliver.
+- Delayed, missed, blocked or undelivered communications.
+- A recipient failing to receive, notice, acknowledge or act on an alert.
+- A Safety Circle contact being unavailable or unable to assist.
+- Technical failures, service interruptions or third-party service outages.
+- A user relying solely on Roam Alone instead of making alternative safety arrangements.
+- Any failure of the application to provide assistance or produce the expected outcome.
 
-**You go. You explore. You live. Sam simply waits for you to check back in.** 🐾
+Nothing in this disclaimer is intended to exclude or limit any liability that cannot lawfully be excluded or limited under applicable South African law.
+
+**By using Roam Alone, users acknowledge that the application provides an additional safety arrangement and that no guarantee of notification delivery, response or assistance is made.**
 
 ---
 
-## Disclaimer
+## COPYRIGHT AND INTELLECTUAL PROPERTY
 
-Roam Alone is an additional safety and welfare-check tool. It is not a substitute for emergency services, professional security services, medical assistance or direct communication with trusted contacts.
+**© 2026 Cindy Swigelaar. All Rights Reserved.**
 
-Notification delivery depends on external services, network availability, device settings and other technical conditions.
+Roam Alone is an independently created project owned and maintained by Cindy Swigelaar.
 
-An alert does not guarantee that someone will respond or that assistance will be provided. Users should maintain appropriate personal safety plans and contact emergency services when immediate assistance is required.
+The original concept, project name, branding, visual identity, application design, original documentation, original written content and original source code are protected by applicable copyright and intellectual property laws.
+
+### Ownership and Permission
+
+Unless expressly stated otherwise:
+
+- The original Roam Alone concept and project identity belong to Cindy Swigelaar.
+- Original application source code and original project materials are owned by Cindy Swigelaar.
+- Project documentation, original designs, graphics and written content may not be reproduced or redistributed without permission.
+- The project may not be copied, republished, modified for redistribution or commercially exploited without prior written permission from the copyright owner, except where permitted by applicable law.
+
+### Third-Party Technologies
+
+Roam Alone uses third-party technologies, services and tools, including Cloudflare, Brevo, JavaScript and other associated technologies.
+
+These products, services, libraries and their respective trademarks remain the property of their respective owners and are governed by their own licences, terms and conditions.
+
+Nothing in this notice claims ownership of third-party software, services or trademarks.
+
+### Permission and Enquiries
+
+For permission to reproduce, use, distribute or commercially incorporate original Roam Alone materials, please contact the copyright owner through the project repository:
+
+https://github.com/Cindy3885/Roam-Alone-Solo-Safety
+
+**Unauthorised reproduction, redistribution or commercial use of original project materials is not permitted without prior written consent, except where permitted by applicable law.**
 
 ---
 
-## License & Ownership
+**ROAM ALONE**
 
-Roam Alone is an independent project maintained by Cindy Swigelaar.
+*Travel informed. Explore confidently. Stay aware.*
 
-Unless otherwise stated, the source code and original project materials are not offered for unrestricted redistribution, commercial reuse or reproduction.
+**Created and maintained by Cindy Swigelaar | South Africa**
 
-Please contact the project owner before using or adapting the project for other purposes.
+© 2026 Cindy Swigelaar. All Rights Reserved.
