@@ -1,8 +1,9 @@
 # Roam Alone 🐾
 
-## Travel informed. Explore confidently. Stay aware.
-
 **Your freedom. Your privacy. Your peace of mind.**
+
+
+**Live Application: https://roam-alone.cindy-swig26.workers.dev**
 
 Roam Alone is an independent South African safety and welfare-check application designed for people who enjoy travelling, exploring and living independently.
 
@@ -23,8 +24,6 @@ Roam Alone was created with that thought in mind, but its purpose extends well b
 It is for independent travellers, solo adventurers, people living alone, holidaymakers, hikers, campers and anyone who values personal freedom while appreciating a sensible safety arrangement.
 
 **You remain independent. You remain private. Your chosen contacts are alerted when a safety event requires their attention.**
-
-**Live Application:** https://roam-alone.cindy-swig26.workers.dev
 
 
 ---
