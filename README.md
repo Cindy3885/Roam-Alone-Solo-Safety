@@ -13,7 +13,7 @@ Whether you're heading out for a night on your own, visiting somewhere new, trav
 
 There is **NO live location tracking, NO continuous GPS monitoring and NO routine reporting of your movements**.
 
-You simply tell Sam, our four-legged mascot (one of the creator's own dogs), where you're going and when you expect to be back. If you don't confirm your safe return or miss a scheduled check-in, an alert is triggered to someone in your chosen Safety Circle.
+You simply tell Sam, our four-legged mascot (one of the creator's own dogs), where you're going and when you expect to be back. If you don't confirm your safe return or miss a scheduled check-in, an automatic alert is triggered to someone in your chosen Safety Circle.
 
 The original inspiration behind Roam Alone came from a very important question:
 
