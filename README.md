@@ -5,7 +5,7 @@
 
 **Live Application: https://roam-alone.cindy-swig26.workers.dev**
 
-Roam Alone is an independent South African safety and welfare-check application designed for people who enjoy travelling, exploring and living independently.
+Roam Alone is a free independent South African safety and welfare-check application designed for people who enjoy travelling, exploring and living independently.
 
 Whether you're heading out on a solo adventure, taking a holiday, hiking a trail, camping, visiting somewhere new or simply going about your everyday life, Roam Alone provides an additional layer of reassurance without compromising your independence.
 
