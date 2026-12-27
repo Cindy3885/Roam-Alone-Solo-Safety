@@ -295,7 +295,7 @@ Roam Alone is designed to provide connection and reassurance, not to replace com
 
 Your safety should always come first.
 
-Responsible Pet Ownership
+**Responsible Pet Ownership**
 
 Roam Alone does not endorse leaving pets unattended at home for extended periods, particularly overnight or for multiple days, without appropriate care and supervision.
 
