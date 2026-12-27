@@ -202,6 +202,8 @@ The following screenshots illustrate the Roam Alone application.
 
 ![Roam Alone Screenshot](./RA.png)
 
+![Roam Alone Screenshot](./RA_2.png)
+
 ![Roam Alone Screenshot](./RA1.png)
 
 ![Roam Alone Screenshot](./RA2.png)
@@ -216,7 +218,6 @@ The following screenshots illustrate the Roam Alone application.
 
 ![Roam Alone Screenshot](./RA7.png)
 
-![Roam Alone Screenshot](./RA_2.png)
 
 ---
 
