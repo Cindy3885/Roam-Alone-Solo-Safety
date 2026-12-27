@@ -283,7 +283,7 @@ Users are responsible for:
 
 Roam Alone must not replace direct contact with emergency services, medical professionals or other appropriate assistance providers. It is a secondary backup system. 
 
-Your Safety Comes First
+**Your Safety Comes First**
 
 Roam Alone does not encourage, recommend or endorse undertaking potentially dangerous activities alone, including solo hiking, remote outdoor adventures, extreme sports or other activities where assistance may not be readily available.
 
